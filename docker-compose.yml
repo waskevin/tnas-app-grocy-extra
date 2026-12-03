@@ -1,0 +1,8 @@
+services:
+  app:
+    image: linuxserver/grocy:4.7.1
+    ports:
+      - "80"
+    volumes:
+      - ./app-data:/config
+    restart: unless-stopped
