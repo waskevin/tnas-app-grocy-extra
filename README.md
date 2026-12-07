@@ -7,3 +7,5 @@ Offline-prepared dual-architecture materials for `linux/amd64` and `linux/arm64`
 - Container port: 80
 - Real NAS evidence: `publish/extra100-grocy-assessment-20261203.json`
 - Submission status: needs_remediation
+- App IDs: `grocy-extra-tnas`, `grocy-extra-tnas-arm64`
+- Package version: `1.0.1`
